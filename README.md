@@ -4,7 +4,7 @@ A web dashboard for testing object detection models on live cameras and recorded
 RTSP stream, a video file or a webcam, pick a model, draw a zone, set an alert rule, and watch what the
 model does frame by frame.
 
-**Try it in your browser, nothing to install: https://mh-masum6875.github.io/cv-test-bench/**
+**Try it in your browser, nothing to install: https://mhmasum.dev/cv-test-bench/**
 
 ![People detected inside a zone on the store sample clip](docs/img/demo.gif)
 
@@ -166,5 +166,5 @@ My code is MIT, see [LICENSE](LICENSE). The bundled YOLOv8n weights are AGPL-3.0
 swap them for your own model in a commercial product. Credits for the models and sample footage are in
 [NOTICE.md](NOTICE.md).
 
-Built by [Maidul Hasan Masum](https://mh-masum6875.github.io). If you need a model trained, made faster
-or checked on your own cameras, see [Work with me](https://mh-masum6875.github.io/cv-test-bench/#/work).
+Built by [Maidul Hasan Masum](https://mhmasum.dev). If you need a model trained, made faster
+or checked on your own cameras, see [Work with me](https://mhmasum.dev/cv-test-bench/#/work).

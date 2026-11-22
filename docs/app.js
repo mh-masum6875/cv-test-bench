@@ -631,7 +631,7 @@ function pageWork() {
     </ul>
     <h2 style="margin:26px 0 10px">See my work first</h2>
     <p class="worklede">You can check how I build things before you write. <a href="#/">Run a detector on your webcam or add your own model</a> on this site,
-      read the <a href="${REPO}" target="_blank" rel="noopener">source code</a>, or see my <a href="https://mh-masum6875.github.io" target="_blank" rel="noopener">background and publications</a>.</p>
+      read the <a href="${REPO}" target="_blank" rel="noopener">source code</a>, or see my <a href="https://mhmasum.dev" target="_blank" rel="noopener">background and publications</a>.</p>
     <p class="worklede">To start, email <a href="mailto:mhmasum6875@gmail.com">mhmasum6875@gmail.com</a> and tell me what you are trying to do.</p>`;
   refreshSide();
 }
