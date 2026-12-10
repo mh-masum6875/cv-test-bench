@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Workshop | CV Lab</title>
+<meta name="description" content="Three small computer vision projects that run in the browser with a webcam: finger counting, ball tracking and drawing recognition. No install, no GPU.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230f766e'/%3E%3Ccircle cx='50' cy='50' r='22' fill='none' stroke='white' stroke-width='7'/%3E%3Ccircle cx='50' cy='50' r='7' fill='white'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../lab/lab.css">
+<link rel="stylesheet" href="workshop.css">
+</head>
+<body>
+<header class="bar">
+  <a class="brand" href="./"><span class="mark"></span>AI Workshop</a>
+  <nav>
+    <a href="../lab/">CV Lab</a>
+    <a href="../">Test Bench</a>
+    <a href="https://mhmasum.dev" target="_blank" rel="noopener">Portfolio</a>
+  </nav>
+</header>
+<main>
+  <section class="intro">
+    <h1>Three small AI projects with just a webcam</h1>
+    <p>Everything runs inside this page on your own computer. You don't need to install anything or have a graphics card, and nothing is uploaded. Pick a project to start.</p>
+  </section>
+  <div class="tasks" id="tabs" role="tablist" aria-label="Projects">
+    <button class="task" role="tab" data-id="fingers"><b>1. Finger counting</b><span>How many fingers are up?</span></button>
+    <button class="task" role="tab" data-id="ball"><b>2. Ball tracking</b><span>Follow a ball on screen</span></button>
+    <button class="task" role="tab" data-id="draw"><b>3. Drawing recognition</b><span>Teach the computer your shapes</span></button>
+  </div>
+  <div class="work">
+    <div class="stage">
+      <div class="canvaswrap" id="outwrap"><canvas id="out" width="640" height="480"></canvas><div id="busy" class="busy hidden"></div></div>
+      <div class="padwrap hidden" id="padwrap"><canvas id="pad" width="280" height="280"></canvas></div>
+      <div class="controls" id="controls"></div>
+      <div class="stats">
+        <div><b id="s1">-</b><span id="s1l"></span></div>
+        <div><b id="s2">-</b><span id="s2l"></span></div>
+        <div><b id="s3">-</b><span id="s3l"></span></div>
+      </div>
+    </div>
+    <aside class="side">
+      <h2 id="t-name"></h2>
+      <p id="t-desc" class="muted"></p>
+      <h3>Try this</h3>
+      <ol id="t-steps" class="steps"></ol>
+      <h3>Result</h3>
+      <div id="result"></div>
+      <h3>How it works</h3>
+      <p id="t-how" class="muted small"></p>
+    </aside>
+  </div>
+  <p class="foot muted small">Hand model: MediaPipe Hand Landmarker (Apache 2.0). The webcam is used only inside this page.</p>
+</main>
+<script type="module" src="workshop.js"></script>
+</body>
+</html>
