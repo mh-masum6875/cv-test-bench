@@ -160,6 +160,14 @@ python tests/test_api.py http://127.0.0.1:8000 samples/demo.mp4     # with the s
 * I tested the server on Windows 11 with Python 3.13. The Mac, Linux and Docker commands are not covered by that test.
 * RF-DETR support is written against the rfdetr package but has not been run.
 
+## Related notes
+
+Posts that explain some of what the bench does under the hood:
+
+- [Reading RTSP Streams with OpenCV and FFmpeg](https://blog.mhmasum.dev/posts/read-rtsp-streams-with-opencv/)
+- [Handling RTSP Dropouts: Reconnects and Health Checks](https://blog.mhmasum.dev/posts/handling-rtsp-dropouts-and-reconnects/)
+- [Designing Alert Rules: Schedules, Cooldowns and Escalation](https://blog.mhmasum.dev/posts/designing-alert-rules/)
+
 ## Licence
 
 My code is MIT, see [LICENSE](LICENSE). The bundled YOLOv8n weights are AGPL-3.0 from Ultralytics, so
